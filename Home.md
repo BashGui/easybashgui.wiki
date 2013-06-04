@@ -1,1 +1,1 @@
-Welcome to the easybashgui wiki!
+An Open Source project to create an "universal" GUI for Bash, through a wrapper to most used widgets used in BSD/GNU-Linux world.
